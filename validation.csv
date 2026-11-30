@@ -1,0 +1,6 @@
+file_name,transcription_raw,transcription_clean,duration,wilaya,region,domain,speaker_gender,speaker_age,source
+audio/dz_corpus_00451.wav,انا كبير قعدت خايف,انا كبير قعدت خايف,2.12,Sidi Bel Abbes,West,dialect_speech,F,20,dialects-ai-foundry
+audio/dz_corpus_00616.wav,احزموا باي دو احدامه سرفاقش يخدمني ماحيبش اخوين سامحنا,احزموا باي دو احدامه سرفاقش يخدمني ماحيبش اخوين سامحنا,8.0,Skikda,East,dialect_speech,unknown,unknown,dialects-ai-foundry-v4
+audio/dz_corpus_00617.wav,اخير من ويلي راسل زامي سفنه ويليا مراقب كيمانشي مهوليليلا محمد راسول الله بنا نحدرس,اخير من ويلي راسل زامي سفنه ويليا مراقب كيمانشي مهوليليلا محمد راسول الله بنا نحدرس,8.1,Skikda,East,dialect_speech,unknown,unknown,dialects-ai-foundry
+audio/dz_corpus_00618.wav,اسف لك اموريسيا,اسف لك اموريسيا,8.0,Skikda,East,dialect_speech,unknown,unknown,dialects-ai-foundry-v4
+audio/dz_corpus_00646.wav,اسحتنا الروح الشفدينا اسحتنا,اسحتنا الروح الشفدينا اسحتنا,3.74,Tebessa,East,dialect_speech,unknown,unknown,dialects-ai-foundry

@@ -1,3 +1,21 @@
+---
+license: other
+language:
+- ar
+- fr
+task_categories:
+- automatic-speech-recognition
+- audio-classification
+tags:
+- algerian-arabic
+- darja
+- maghrebi-arabic
+- speech-corpus
+- edge-ai
+- medical-asr
+- ecommerce-asr
+pretty_name: Sawt-DZ Enterprise Algerian Arabic Speech Corpus (Showcase)
+---
 
 # Sawt-DZ Unified Algerian Dialect Speech & NLP Corpus
 **Production-Ready Darja Speech Data, Domain Lexicons & Edge ASR Benchmarks**

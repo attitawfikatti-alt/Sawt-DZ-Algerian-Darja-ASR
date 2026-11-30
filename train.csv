@@ -1,0 +1,21 @@
+file_name,transcription_raw,transcription_clean,duration,wilaya,region,domain,speaker_gender,speaker_age,source
+audio/dz_corpus_00001.wav,السلام عليكم ومرحبا بجميع متتبعي و زوار القناة نتمنا انشاله تكونو بخير وعلي خير,السلام عليكم ومرحبا بجميع متتبعي و زوار القناة نتمنا انشاله تكونو بخير وعلي خير,5.07,Annaba,East,dialect_speech,M,45,dialects-ai-foundry
+audio/dz_corpus_00002.wav,السلام عليكم ومرحبا بجميع متتبعي و زوار القناه نتمنا انشاله تكونو بخير وعلي خير,السلام عليكم ومرحبا بجميع متتبعي و زوار القناه نتمنا انشاله تكونو بخير وعلي خير,5.07,Annaba,East,dialect_speech,unknown,unknown,dialects-ai-foundry-v4
+audio/dz_corpus_00003.wav,القطار لي تظهر يسار الشاشة,القطار لي تظهر يسار الشاشة,2.03,Annaba,East,dialect_speech,M,45,dialects-ai-foundry
+audio/dz_corpus_00031.wav,اليوم رانا نصبنا الورشة,اليوم رانا نصبنا الورشة,1.61,Batna,Aures,dialect_speech,M,46,dialects-ai-foundry
+audio/dz_corpus_00033.wav,بيرو دتيد وسيب ديفيزيونال شاف دو بروجي نتايا,بيرو دتيد وسيب ديفيزيونال شاف دو بروجي نتايا,3.66,Batna,Aures,dialect_speech,M,46,dialects-ai-foundry
+audio/dz_corpus_00034.wav,تاني المواطن بعد بيه حنا,تاني المواطن بعد بيه حنا,1.72,Batna,Aures,dialect_speech,M,46,dialects-ai-foundry
+audio/dz_corpus_00050.wav,المهم كيما قاله الاسعار راها كيما فاله لباس مشاء الله,المهم كيما قاله الاسعار راها كيما فاله لباس مشاء الله,2.42,Bechar,South,dialect_speech,M,48,dialects-ai-foundry
+audio/dz_corpus_00051.wav,المهم هاذ الخير تاع شياه سيدي مرحبا وسهلا خير تاع شياه راه هنايا لسوام راها زينة راها كيما قالك,المهم هاذ الخير تاع شياه سيدي مرحبا وسهلا خير تاع شياه راه هنايا لسوام راها زينة راها كيما قالك,5.94,Bechar,South,dialect_speech,M,48,dialects-ai-foundry
+audio/dz_corpus_00052.wav,المهم هاذ الخير تاع شياه سيدي مرحبا وسهلا خير تاع شياه راه هنايا لسوام راها زينه راها كيما قالك,المهم هاذ الخير تاع شياه سيدي مرحبا وسهلا خير تاع شياه راه هنايا لسوام راها زينه راها كيما قالك,5.94,Bechar,South,dialect_speech,unknown,unknown,dialects-ai-foundry-v4
+audio/dz_corpus_00071.wav,آتو برهانكم ان كنتم صادقين,اتو برهانكم ان كنتم صادقين,1.99,Djelfa,High Plateaus,dialect_speech,M,30,dialects-ai-foundry
+audio/dz_corpus_00072.wav,الاوكسجين تاع سيدي ربي بداو يبخلونا بيه يا مخلوق ربي,الاوكسجين تاع سيدي ربي بداو يبخلونا بيه يا مخلوق ربي,2.89,Djelfa,High Plateaus,dialect_speech,M,30,dialects-ai-foundry
+audio/dz_corpus_00073.wav,الرسول صلي الله عليه وسلم قال يجب الا يكون الانسان امعة,الرسول صلي الله عليه وسلم قال يجب الا يكون الانسان امعة,3.42,Djelfa,High Plateaus,dialect_speech,M,30,dialects-ai-foundry
+audio/dz_corpus_00111.wav,الام عليكم كي راكم دايرين غايه لباس,الام عليكم كي راكم دايرين غايه لباس,7.06,El Bayadh,High Plateaus,dialect_speech,unknown,unknown,dialects-ai-foundry-v4
+audio/dz_corpus_00113.wav,صباحك و رباحك و مائه ناقه في مراحك,صباحك و رباحك و ماءه ناقه في مراحك,10.0,El Bayadh,High Plateaus,dialect_speech,unknown,unknown,dialects-ai-foundry-v4
+audio/dz_corpus_00114.wav,ك واش يعجبك و البس واش يعجب الناس,ك واش يعجبك و البس واش يعجب الناس,7.05,El Bayadh,High Plateaus,dialect_speech,unknown,unknown,dialects-ai-foundry-v4
+audio/dz_corpus_00213.wav,السلام عليكم رانا غايه الحمد لله لباس,السلام عليكم رانا غايه الحمد لله لباس,10.0,General Algeria,General,dialect_speech,unknown,unknown,dialects-ai-foundry-v4
+audio/dz_corpus_00214.wav,الله لا يركب فاس علي هراوه,الله لا يركب فاس علي هراوه,5.0,General Algeria,General,dialect_speech,unknown,unknown,dialects-ai-foundry-v4
+audio/dz_corpus_00215.wav,ابعتلي تصويرة حقيقية للمنتج بلا فوطوشوب باش نشوف مليح,ابعتلي تصويرة حقيقية للمنتج بلا فوطوشوب باش نشوف مليح,6.76,General Algeria,General,ecommerce,unknown,unknown,sawt-dz-combined-v1
+audio/dz_corpus_00447.wav,البنت تاع البارح راها هنا,البنت تاع البارح راها هنا,1.69,Sidi Bel Abbes,West,dialect_speech,F,20,dialects-ai-foundry
+audio/dz_corpus_00449.wav,الصباح نضت ديت الغلم للواد,الصباح نضت ديت الغلم للواد,3.97,Sidi Bel Abbes,West,dialect_speech,F,20,dialects-ai-foundry

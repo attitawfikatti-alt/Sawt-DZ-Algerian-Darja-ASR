@@ -1,0 +1,6 @@
+file_name,transcription_raw,transcription_clean,duration,wilaya,region,domain,speaker_gender,speaker_age,source
+audio/dz_corpus_00647.wav,كرحنا مدوه كرحنا ملحباس كرحنا مدنيا كنتنا تضع بجميعين,كرحنا مدوه كرحنا ملحباس كرحنا مدنيا كنتنا تضع بجميعين,6.0,Tebessa,East,dialect_speech,unknown,unknown,dialects-ai-foundry
+audio/dz_corpus_00648.wav,لقد اتبقت في الراسه لقد اتبقت في الراسه,لقد اتبقت في الراسه لقد اتبقت في الراسه,6.02,Tebessa,East,dialect_speech,unknown,unknown,dialects-ai-foundry
+audio/dz_corpus_00653.wav,ااااااا يحب الفقراء,ااااااا يحب الفقراء,2.37,Tizi Ouzou,Kabylie,dialect_speech,M,50,dialects-ai-foundry
+audio/dz_corpus_00654.wav,ابنائي الشباب,ابناءي الشباب,1.21,Tizi Ouzou,Kabylie,dialect_speech,M,50,dialects-ai-foundry
+audio/dz_corpus_00655.wav,اقول لكم,اقول لكم,3.17,Tizi Ouzou,Kabylie,dialect_speech,M,50,dialects-ai-foundry
