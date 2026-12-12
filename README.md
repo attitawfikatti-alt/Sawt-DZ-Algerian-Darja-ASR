@@ -1,49 +1,25 @@
----
-license: other
-language:
-- ar
-- fr
-task_categories:
-- automatic-speech-recognition
-- audio-classification
-tags:
-- algerian-arabic
-- darja
-- maghrebi-arabic
-- speech-corpus
-- edge-ai
-- medical-asr
-- ecommerce-asr
-pretty_name: Sawt-DZ Enterprise Algerian Arabic Speech Corpus (Showcase)
----
+# Sawt-DZ Med
+**Offline Edge-AI Medical Reception Assistant for Low-Resource Dialects**
 
-# Sawt-DZ Unified Algerian Dialect Speech & NLP Corpus
-**Production-Ready Darja Speech Data, Domain Lexicons & Edge ASR Benchmarks**
+[![Stage](https://img.shields.io/badge/TRL-6%20(Working%20MVP)-success)]()
+[![Inference](https://img.shields.io/badge/Inference-100%25%20Offline%20Edge--AI-blue)]()
+[![Engine](https://img.shields.io/badge/Engine-whisper.cpp%20(Q5__1)-orange)]()
+[![Live Demo](https://img.shields.io/badge/HuggingFace-Live%20ASR%20Demo-yellow)](https://huggingface.co/spaces/Termuxphone/Sawt-DZ-Live)
 
-> **Commercial Licensing Notice:** This public repository hosts a **30-utterance multi-wilaya evaluation showcase** (`16kHz` Mono WAV) for technical benchmarking. The full production corpus (**677+ verified utterances** and expanding weekly via our automated PII-stripped reception flywheel) is maintained privately (`Termuxphone/sawt-dz-enterprise-private`) for licensed enterprise partners.
+## Overview
+**Sawt-DZ Med** is an offline-first Android reception assistant built for private medical clinics and outpatient centers. Powered by quantized `whisper.cpp` models fine-tuned on multi-wilaya Algerian Darja, it runs locally on budget Android smartphones to automate patient call and message triage, classify 33 medical symptom categories, and log appointments into local SQLite/Excel databases with zero internet or cloud API cost.
 
----
 
-## Why Speech AI & Contact-Center Teams License Sawt-DZ
-Building clean Maghrebi speech datasets from scratch drains engineering budgets and delays product launches. **Sawt-DZ** eliminates data-cleaning bottlenecks:
 
-| Business Metric | Building In-House from Scratch | Licensing **Sawt-DZ Enterprise** |
-| :--- | :--- | :--- |
-| **Time-to-Production** | 3–6 months (recruitment, recording, QA) | **Under 15 minutes** (ready-to-train `train`/`val`/`test` splits) |
-| **Engineering Overhead** | High (noise filtering, resampling, deduplication) | **Zero preprocessing** (`16kHz` Mono PCM, MD5-deduplicated) |
-| **Acquisition Cost** | High operational & annotation payroll | **Predictable licensing** at a fraction of in-house cost |
-| **Privacy & Compliance** | High PII exposure risk in call logs | **Automated PII scrubbing** (`[PATIENT]`, `[PHONE]`) |
 
----
+## Technical Benchmarks
+| Feature | Specification |
+| :--- | :--- |
+| **Acoustic Engine** | Fine-tuned Whisper-small quantized to `GGML Q5_1` (`whisper.cpp`) |
+| **Target Hardware** | Standard consumer Android devices (4GB RAM / Helio G85) |
+| **Medical Triage** | Automated symptom classification across **33 clinical categories** |
+| **Data Sovereignty** | Local SQLite & Excel export; zero patient audio leaves the device |
 
-## Enterprise Assets Included
-1. **Multi-Wilaya Speech Corpus:** Covers 9 Algerian wilayas (Sidi Bel Abbès, El Bayadh, Djelfa, Skikda, Annaba, Tizi Ouzou, Béchar, Batna, Tébessa) across `dialect_speech`, `ecommerce`, `proverbs`, and `medical_service`.
-2. **Darja–French Domain Lexicon (`lexicon/sawt_dz_med_lexicon.json`):** 26 clinical categories and 6 administrative intents built for hotword boosting and contextual biasing.
-3. **Edge ASR Benchmarks (`benchmarks/whisper_sawt_dz_benchmark.json`):** Quantized CPU evaluation (`whisper.cpp`) demonstrating up to **98.1% character accuracy** on mobile hardware.
-
----
-
-## Enterprise Licensing & Custom Data Collection
-To request access to the full private corpus (`Termuxphone/sawt-dz-enterprise-private`), recurring monthly data batches, or custom regional data collection across Algeria:
-* **Lead Architect:** Tawfik Atti (`Termuxphone`)
-* **GitHub:** https://github.com/attitawfikatti-alt
+## Live Links
+* **Interactive ASR Demo:** [Sawt-DZ Live on Hugging Face](https://huggingface.co/spaces/Termuxphone/Sawt-DZ-Live)
+* **Speech Corpus:** [sawt-dz-combined Dataset](https://huggingface.co/datasets/Termuxphone/sawt-dz-combined)
