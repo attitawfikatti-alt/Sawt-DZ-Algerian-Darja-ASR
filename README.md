@@ -12,6 +12,8 @@
 
 
 
+![Sawt-DZ Med Android Demo](assets/app_demo.jpg)
+
 ## Technical Benchmarks
 | Feature | Specification |
 | :--- | :--- |
